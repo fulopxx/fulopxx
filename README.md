@@ -23,7 +23,7 @@ and evaluating LLMs locally, on your own hardware.
 
 | Project | Description |
 |---|---|
-| [lmstudio-tuner-bench](https://github.com/fulopxx/lmstudio-tuner-bench) | Benchmark and tune local LLMs in LM Studio on your own hardware |
+| [lmstudio-tuner-bench](https://github.com/fulopxx/lmstudio-tuner-bench) | Benchmark local LLMs in LM Studio: speed/memory tuning and agent tool-use reliability |
 | [python_pub](https://github.com/fulopxx/python_pub) | A collection of my public Python projects |
 
 <!-- TODO: add further own projects here, if public (e.g. CodStyleDemoClaude) -->
