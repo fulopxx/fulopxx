@@ -6,8 +6,10 @@ and evaluating LLMs locally, on your own hardware.
 
 ## What I work on
 
-- **Local LLM inference & benchmarking**: measuring and tuning model performance on
-  consumer hardware (LM Studio, quantization, context and GPU offload settings)
+- **Local LLM benchmarking**: load-parameter sweeps (context, GPU offload, KV cache, batch, threads)
+  to find the fastest stable settings on consumer hardware
+- **Agent evaluation**: a TypeScript agent harness with sandboxed tools, limits and full traces;
+  FMEA-style failure taxonomy and per-model reliability reports
 - **AI tooling**: RAG and MCP-based architectures, agentic development workflows
 - **Python**: automation, test and analysis tools
 
